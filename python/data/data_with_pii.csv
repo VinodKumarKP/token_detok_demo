@@ -1,0 +1,4 @@
+user_id,name,email,transaction_amount
+1,John Doe,john.doe@example.com,100.50
+2,Jane Smith,jane.smith@example.com,250.75
+3,Peter Jones,peter.jones@example.com,50.00
